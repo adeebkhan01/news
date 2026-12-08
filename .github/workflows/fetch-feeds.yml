@@ -30,7 +30,7 @@ jobs:
       # dependency — but it needs a Node new enough to carry it. ubuntu-latest
       # ships a Node, but not a pinned one; this is what guarantees a version
       # that actually has it.
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
 
